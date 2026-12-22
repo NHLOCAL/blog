@@ -3,6 +3,14 @@ layout: default
 ---
 
 <div class="homepage" data-pagefind-ignore>
+  <section class="new-blog-card" aria-labelledby="new-blog-title">
+    <h2 id="new-blog-title">החיים היקום וכל מה שמיותר</h2>
+    <p>פוסטים קצרים על בינה מלאכותית, תגליות קטנות תוך כדי עבודה ושאלות חשובות לחיים, כמו למה ביסקוויט לא נמס טוב בשוקו.</p>
+    <a class="new-blog-card-link" href="{{ site.new_blog_url }}">
+      לבלוג החדש <i class="bi bi-arrow-left" aria-hidden="true"></i>
+    </a>
+  </section>
+
   {% assign all_items = site.posts | concat: site.quotes | sort: 'date' | reverse %}
   {% assign latest_item = all_items | first %}
 
